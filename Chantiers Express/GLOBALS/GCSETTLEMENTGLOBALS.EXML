@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Data template="cGcSettlementGlobals">
+  <Property name="BuildingUpgradeTimeInSeconds" value="468" />
+  <Property name="SettlementBuildingTimes">
+    <Property name="Settlement_LandingZone" value="36" />
+    <Property name="Settlement_Bar" value="36" />
+    <Property name="Settlement_Tower" value="36" />
+    <Property name="Settlement_Market" value="72" />
+    <Property name="Settlement_Small" value="12" />
+    <Property name="Settlement_SmallIndustrial" value="12" />
+    <Property name="Settlement_Medium" value="28" />
+    <Property name="Settlement_Large" value="72" />
+    <Property name="Settlement_SheriffsOffice" value="1" />
+    <Property name="Settlement_Double" value="36" />
+    <Property name="Settlement_Farm" value="56" />
+    <Property name="Settlement_Factory" value="56" />
+    <Property name="Settlement_FishPond" value="12" />
+    <Property name="Settlement_Builders_RoboArm" value="36" />
+  </Property>
+</Data>
