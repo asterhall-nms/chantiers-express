@@ -11,7 +11,7 @@ Settlement buildings in No Man's Sky go up and upgrade faster. Costs, production
 | Upgrading a building | 13 hours | about 8 minutes |
 | Each stage of construction | 90 seconds to 2 hours | 1 to 72 seconds |
 
-Too fast? [Startuner](https://github.com/clement669/nms-mod-config-menu) (free, optional) offers four speeds, from almost instant to the game's own, and a setting for each building.
+Too fast? [Startuner](https://github.com/asterhall-nms/startuner) (free, optional) offers four speeds, from almost instant to the game's own, and a setting for each building.
 
 ## Installation
 

@@ -11,7 +11,7 @@ Les bâtiments des colonies de No Man's Sky se construisent et s'améliorent plu
 | Améliorer un bâtiment | 13 heures | environ 8 minutes |
 | Chaque étape d'un chantier | 90 secondes à 2 heures | 1 à 72 secondes |
 
-Trop rapide ? [Startuner](https://github.com/clement669/nms-mod-config-menu) (gratuit, facultatif) propose quatre vitesses, de presque immédiat au rythme du jeu, et un réglage pour chaque bâtiment.
+Trop rapide ? [Startuner](https://github.com/asterhall-nms/startuner) (gratuit, facultatif) propose quatre vitesses, de presque immédiat au rythme du jeu, et un réglage pour chaque bâtiment.
 
 ## Installation
 
